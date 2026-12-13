@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Horizon | Upcoming Events</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="sun" aria-hidden="true"></div>
+    <div class="header-text">
+      <p class="tagline">Event management, Peshawar</p>
+      <h1>Event Horizon</h1>
+      <p class="subtitle">Every great evening starts just over the horizon.</p>
+    </div>
+    <ul class="stats">
+      <li><strong id="count-upcoming">0</strong><span>Upcoming</span></li>
+      <li><strong id="count-past">0</strong><span>Past</span></li>
+      <li><strong id="count-total">0</strong><span>Total</span></li>
+    </ul>
+  </header>
+
+  <main class="layout">
+
+    <!-- ===== Add event form ===== -->
+    <section class="panel" aria-labelledby="form-title">
+      <h2 id="form-title">Issue a new ticket</h2>
+      <form id="event-form" novalidate>
+        <label for="event-name">Event Name</label>
+        <input type="text" id="event-name" maxlength="60" placeholder="e.g. Winter Food Gala">
+
+        <label for="event-date">Event Date</label>
+        <input type="date" id="event-date">
+
+        <label for="event-description">Event Description</label>
+        <textarea id="event-description" rows="4" maxlength="220" placeholder="Venue, timing and what to expect"></textarea>
+
+        <p id="form-warning" class="warning" role="alert" hidden></p>
+        <p id="form-success" class="success" role="status" hidden></p>
+
+        <button type="submit" class="btn-add">Add Event</button>
+      </form>
+    </section>
+
+    <!-- ===== Event list ===== -->
+    <section class="events" aria-labelledby="list-title">
+      <div class="events-top">
+        <h2 id="list-title">Event Line-up</h2>
+        <input type="search" id="search" placeholder="Search by name or date" aria-label="Search events by name or date">
+      </div>
+      <ul class="legend">
+        <li><span class="dot dot-upcoming"></span>Upcoming</li>
+        <li><span class="dot dot-past"></span>Past</li>
+      </ul>
+      <div id="event-list" class="event-list"></div>
+      <p id="empty-message" class="empty" hidden>No events match your search.</p>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <p><strong>Event Horizon</strong></p>
+    <p>Designed and developed by Abdul Majid (24pwdsc0177) &middot; &copy; <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
